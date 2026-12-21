@@ -1,16 +1,5 @@
 [
   {
-    "timestamp": "2026-07-17T22:25:40.036351+00:00",
-    "viewers": {
-      "s0LLVQeMmtU": 528,
-      "1wECsnGZcfc": 630,
-      "nObUcHKZEGY": 223,
-      "3miKzKlmA-4": 0,
-      "281kTVNp8Wc": 0,
-      "AT0fo8Ty4jo": 0
-    }
-  },
-  {
     "timestamp": "2026-07-17T23:28:03.775790+00:00",
     "viewers": {
       "s0LLVQeMmtU": 555,
@@ -15835,6 +15824,17 @@
       "1wECsnGZcfc": 6321,
       "nObUcHKZEGY": 18606,
       "3miKzKlmA-4": 0,
+      "281kTVNp8Wc": 0,
+      "AT0fo8Ty4jo": 0
+    }
+  },
+  {
+    "timestamp": "2026-12-21T07:38:29.210530+00:00",
+    "viewers": {
+      "s0LLVQeMmtU": 0,
+      "1wECsnGZcfc": 8081,
+      "nObUcHKZEGY": 21577,
+      "3miKzKlmA-4": 162,
       "281kTVNp8Wc": 0,
       "AT0fo8Ty4jo": 0
     }
